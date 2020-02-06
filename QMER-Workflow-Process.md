@@ -54,7 +54,7 @@ confusion.
 
         -   Figures/Tables
 
-> \* Log File: The log file is a record of every decision made with data
+> ```Log File``` : The log file is a record of every decision made with data
 > and towards which goal. It should have the date you worked on
 > something, which file you used, and what decisions were made. Think of
 > this as a journal of your decisions. You should be able to retrace
