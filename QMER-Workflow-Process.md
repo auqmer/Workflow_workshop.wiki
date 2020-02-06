@@ -1,6 +1,7 @@
 Creating a directory structure:
 The main breakdown for a working file directory structure is to set the difference between files that are to be Posted (i.e. fixed, not changed), and those that you are ‘working in,’ that may be altered. As the first principle of reproducible research, the goal is to move files from the working to the posted categories to the point that all files are posted and the entire project can be reproduced easily without confusion. 
-    • Project Name (e.g. for a paper on Rural Mathematic Gaps = RMG)
+    
+* Project Name (e.g. for a paper on Rural Mathematic Gaps = RMG)
         ◦ Documentation (Log File*, Codebooks*, IRB, outlines, etc)
         ◦ Working (Files you are working on. You may further use sub directories or use filenames to differentiate the main categories below)
             ▪ ToDo. A list of tasks to work on, with directions to which files.
