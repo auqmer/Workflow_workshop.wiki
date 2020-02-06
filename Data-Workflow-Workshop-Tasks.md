@@ -1,3 +1,5 @@
+![](https://github.com/auqmer/Workflow_workshop/blob/master/figures/qmer.png)
+
 ## **TASK 1: Descriptive Figures for Mathematics Achievement Gaps**
 
 *You are starting on the rural mathematics gap paper and are interested
