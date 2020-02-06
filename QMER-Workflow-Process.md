@@ -54,15 +54,11 @@ confusion.
 
         -   Figures/Tables
 
-> ```Log File``` : The log file is a record of every decision made with data
-> and towards which goal. It should have the date you worked on
-> something, which file you used, and what decisions were made. Think of
-> this as a journal of your decisions. You should be able to retrace
-> your steps here.
->
-> \* Codebook: Similarly, if you are creating a lot of variables and
-> need a place to sort them and describe them, use a spreadsheet to name
-> each variable and add comments on 1) how it was calculated, 2) What it
-> is used for, and 3) what is meant by null/na if necessary
+*```Log File``` : The log file is a record of every decision made with data and towards which goal. It should have the date you worked on something, which file you used, and what decisions were made. Think of this as a journal of your decisions. You should be able to retrace your steps here.
+
+* ```Codebook```: Similarly, if you are creating a lot of variables and
+ need a place to sort them and describe them, use a spreadsheet to name
+ each variable and add comments on 1) how it was calculated, 2) What it
+ is used for, and 3) what is meant by null/na if necessary
 
   
