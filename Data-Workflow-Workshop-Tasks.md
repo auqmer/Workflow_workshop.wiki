@@ -27,7 +27,7 @@ in understanding some of the features of education in Alabama.*
 not disaggregating by grade level and subject. You decide to focus on
 4^th^ grade math.*
 
-1.  Redo the figures only for 4^th^ grade math
+1.  Redo the figures only for $4^th$ grade math
 
 2.  Use the appropriate methods for document and save your work
 
