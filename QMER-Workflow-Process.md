@@ -65,38 +65,4 @@ confusion.
 > each variable and add comments on 1) how it was calculated, 2) What it
 > is used for, and 3) what is meant by null/na if necessary
 
-  Project Example                                                             
-  ----------------- ------------- ------------------- ----------------------- ---------------------------------------------------------------------
-                    **Level 1**   **Level 2**         **Level 3**             **Purpose**
-  /RMG                                                                        
-                    /Docs                                                     Documentation Folder
-                                  Log.docx                                    Log file of data decisions and progress
-                                  Codebook.xlsx                               Variable Names, how calculated, and purpose
-                                  /IRB                                        IRB Materials
-                                  /Draft                                      Written Draft of Paper
-                    /Working                                                  Folder for Items being worked on
-                                  ToDo.docx                                   List of tasks to do. Good to work backwards from research questions
-                                  /Syntax                                     Folder for Syntax
-                                                      RMG\_Import.do          
-                                                      RMG\_Clean1.do          
-                                                      RMG\_Vars1.do           
-                                                      RMG\_Descript1.do       
-                                                      RMG\_Analysis1.do       
-                                                      RMG\_Scratch.do         
-                                  /DataDeriv                                  
-                                                      RMGFull.dta             Data derived from the main set.
-                                                      RMG\_Sc\_Collapse.dta   Data collapsed at the school level for certain analyses
-                                  /Figures\_Tables                            
-                                                      AllFormatted.xlsx       All Tables Formatted for manuscript
-                                                      Descriptives1.xlsx      
-                                                      Models1-5.xlsx          
-                    /Posted                                                   Folder for Fixed/Finished files
-                                  /Dataset                                    
-                                  /Syntax                                     
-                                  /Figures\_Tables                            Final Tables/Figures
-                                  /Submission1\_EAQ                           Submission to Journal
-                                                      Manuscript.docx         
-                                                      Cover Letter.docx       
-                                  /Submission2\_ER                            
-                                                      Manuscript.docx         
-                                                      Cover Letter.docx        
+  
